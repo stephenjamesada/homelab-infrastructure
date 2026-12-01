@@ -7,6 +7,8 @@ This is my repository for documenting what my single-machine homelab is and what
 
 - [phosts.md](phosts.md) → Public hosts file, showing basic node information
 - [topology.dot](topology.dot) → Graph-as-code for topology diagram
+- [topology.svg](topology.svg) → Generated vector image of the topology
+- [build-topology.sh](build-topology.sh) → Extremely simple Bash script that automates topology construction
 
 ## Hardware
 
