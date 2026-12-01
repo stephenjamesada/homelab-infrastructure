@@ -3,6 +3,10 @@
 This is my repository for documenting what my single-machine homelab is and what it does.
 [homelab-notes](https://github.com/stephenjamesada/homelab-notes) is different, documenting its process.
 
+## Repository Contents
+
+- [phosts.md](phosts.md) → Public hosts file, showing basic node information
+
 ## Hardware
 
 - **Machine**: Lenovo Thinkpad T560
