@@ -1,6 +1,7 @@
 # Homelab Infrastructure
 
-IaC for homelab management and automation
+This is my repository for documenting what my single-machine homelab is and what it does.
+[homelab-notes](https://github.com/stephenjamesada/homelab-notes) is different, documenting its process.
 
 ## Hardware
 
@@ -10,6 +11,19 @@ IaC for homelab management and automation
 - **RAM**: Kingston 16GB DDR3
 - **Storage**: Intel DC S3700-Series 1TB Enterprise SATA SSD
 
-## Services Hosted
+## Host Software
 
-- Gitea
+- KVM/QEMU
+- Tailscale
+
+## Virtual Machines
+
+- OPNsense (VM LAN, tailnet exit node, subnet routes advertised to nodes on tailnet)
+- GNS3 (for network topologies; see [topologies](https://github.com/stephenjamesada/topologies))
+- HAOS (home automation; considered for removal)
+- Debian (planned for Docker)
+- Windows Server 2022 (Active Directory learning)
+
+> My Windows Server 2022 license expires soon, so the plan is to swap it out either with Fedora Server,
+> Rocky Linux, or AlmaLinux and use FreeIPA as a replacement identity server. I may also consider removing
+> HAOS from the stack because it has been sitting unused for some time now, so I can save resources.
