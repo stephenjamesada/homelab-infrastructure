@@ -23,6 +23,16 @@ digraph homelab {
         windows[label="Windows Server 2022\n(AD/DS)"]
     }
 
+    subgraph cluster_devices {
+        label="Other Tailnet Nodes";
+
+        tailscale;
+
+        pc[label="Desktop\n(Debian Workstation)"];
+        phone[label="Phone"];
+        laptop[label="Laptop"];
+    }
+
     hypervisor -> opnsense;
     hypervisor -> docker;
     hypervisor -> gns3;
@@ -30,4 +40,8 @@ digraph homelab {
     hypervisor -> windows;
 
     opnsense -> tailscale;
+
+    tailscale -> pc;
+    tailscale -> phone;
+    tailscale -> laptop;
 }
