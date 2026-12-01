@@ -8,25 +8,24 @@
  viewBox="0.00 0.00 1071.00 390.22" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 386.22)">
 <title>homelab</title>
-<polygon fill="white" stroke="transparent" points="-4,4 -4,-386.22 1067,-386.22 1067,4 -4,4"/>
 <g id="clust1" class="cluster">
 <title>cluster_physical</title>
-<polygon fill="none" stroke="black" points="621,-281.48 621,-374.22 811,-374.22 811,-281.48 621,-281.48"/>
+<polygon fill="white" stroke="black" points="621,-281.48 621,-374.22 811,-374.22 811,-281.48 621,-281.48"/>
 <text text-anchor="middle" x="716" y="-359.02" font-family="Times,serif" font-size="14.00">Physical Infrastructure</text>
 </g>
 <g id="clust2" class="cluster">
 <title>cluster_network</title>
-<polygon fill="none" stroke="black" points="8,-108.74 8,-273.48 326,-273.48 326,-108.74 8,-108.74"/>
+<polygon fill="white" stroke="black" points="8,-108.74 8,-273.48 326,-273.48 326,-108.74 8,-108.74"/>
 <text text-anchor="middle" x="167" y="-258.28" font-family="Times,serif" font-size="14.00">Networking</text>
 </g>
 <g id="clust3" class="cluster">
 <title>cluster_services</title>
-<polygon fill="none" stroke="black" points="334,-180.74 334,-273.48 1055,-273.48 1055,-180.74 334,-180.74"/>
+<polygon fill="white" stroke="black" points="334,-180.74 334,-273.48 1055,-273.48 1055,-180.74 334,-180.74"/>
 <text text-anchor="middle" x="694.5" y="-258.28" font-family="Times,serif" font-size="14.00">VM Services</text>
 </g>
 <g id="clust4" class="cluster">
 <title>cluster_devices</title>
-<polygon fill="none" stroke="black" points="15,-8 15,-100.74 470,-100.74 470,-8 15,-8"/>
+<polygon fill="white" stroke="black" points="15,-8 15,-100.74 470,-100.74 470,-8 15,-8"/>
 <text text-anchor="middle" x="242.5" y="-85.54" font-family="Times,serif" font-size="14.00">Other Tailnet Nodes</text>
 </g>
 <!-- hypervisor -->

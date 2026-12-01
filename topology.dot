@@ -1,14 +1,17 @@
 digraph homelab {
+    bgcolor="transparent";
     rankdir=TB;
 
     subgraph cluster_physical {
         label="Physical Infrastructure";
+        bgcolor="white";
 
         hypervisor[label="Ubuntu Server\n(KVM/QEMU)"];
     }
 
     subgraph cluster_network {
         label="Networking";
+        bgcolor="white";
 
         opnsense[label="OPNsense\n(VM LAN, Tailnet exit node)"];
         tailscale[label="Tailscale"];
@@ -16,6 +19,7 @@ digraph homelab {
 
     subgraph cluster_services {
         label="VM Services";
+        bgcolor="white";
 
         docker[label="Docker\n(Debian)"];
         gns3[label="GNS3"];
@@ -25,6 +29,7 @@ digraph homelab {
 
     subgraph cluster_devices {
         label="Other Tailnet Nodes";
+        bgcolor="white";
 
         tailscale;
 
