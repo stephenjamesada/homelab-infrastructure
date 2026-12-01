@@ -6,6 +6,7 @@ This is my repository for documenting what my single-machine homelab is and what
 ## Repository Contents
 
 - [phosts.md](phosts.md) → Public hosts file, showing basic node information
+- [topology.dot](topology.dot) → Graph-as-code for topology diagram
 
 ## Hardware
 
@@ -31,3 +32,9 @@ This is my repository for documenting what my single-machine homelab is and what
 > My Windows Server 2022 license expires soon, so the plan is to swap it out either with Fedora Server,
 > Rocky Linux, or AlmaLinux and use FreeIPA as a replacement identity server. I may also consider removing
 > HAOS from the stack because it has been sitting unused for some time now, so I can save resources.
+
+---
+
+## Topology
+
+![Homelab Topology](topology.svg)
