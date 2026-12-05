@@ -29,7 +29,6 @@ This is my repository for documenting what my single-machine homelab is and what
 
 - OPNsense (VM LAN, tailnet exit node, subnet routes advertised to nodes on tailnet)
 - GNS3 (for network topologies; see [topologies](https://github.com/stephenjamesada/topologies))
-- HAOS (home automation; considered for removal)
 - Debian (planned for Docker)
 - Windows Server 2022 (Active Directory learning)
 
