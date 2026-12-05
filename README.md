@@ -10,6 +10,7 @@ This is my repository for documenting what my single-machine homelab is and what
 - [topology.svg](topology.svg) → Generated vector image of the topology
 - [build-topology.sh](build-topology.sh) → Extremely simple Bash script that automates topology construction
 - [ansible/](ansible) → Ansible configuration, inventory and playbooks
+- [compose/](compose) → Docker compose files separated by service
 
 ## Hardware
 
