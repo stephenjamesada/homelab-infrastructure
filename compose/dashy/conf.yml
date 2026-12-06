@@ -1,0 +1,38 @@
+pageInfo:
+  title: Stephen's Homelab
+  description: Single Machine (Ubuntu Server ThinkPad T560)
+
+appConfig:
+  theme: high-contrast-dark
+  layout: masonry
+  auth:
+    enableGuestAccess: true
+
+sections:
+  - name: Services
+    items:
+      - title: Gitea
+        url: http://gitea.home.arpa
+        icon: si-gitea
+      - title: Portainer
+        url: http://portainer.home.arpa
+        icon: si-portainer
+      - title: NPM
+        url: http://npm.home.arpa
+        icon: si-nginxproxymanager
+      - title: FileGator
+        url: http://filegator.home.arpa
+        icon: si-files
+      - title: Dozzle
+        url: http://dozzle.home.arpa
+  - name: External Resources
+    items:
+      - title: Simple Icons
+        url: https://www.simpleicons.org
+        icon: si-simpleicons
+      - title: GitHub
+        url: https://github.com/
+        icon: si-github
+      - title: Docker Hub
+        url: https://hub.docker.com/
+        icon: si-docker
