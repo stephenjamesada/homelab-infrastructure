@@ -36,6 +36,14 @@ This is my repository for documenting what my single-machine homelab is and what
 > Rocky Linux, or AlmaLinux and use FreeIPA as a replacement identity server. I may also consider removing
 > HAOS from the stack because it has been sitting unused for some time now, so I can save resources.
 
+## Docker Containers
+
+- Gitea (self-host repositories)
+- FileGator (surface-level srv administration)
+- Portainer (container management)
+- Dashy (homelab homepage)
+- Nginx Proxy Manager (NPM; reverse proxy for all web services)
+
 ---
 
 ## Topology
