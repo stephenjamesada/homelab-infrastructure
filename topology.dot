@@ -23,7 +23,6 @@ digraph homelab {
 
         docker[label="Docker\n(Debian)"];
         gns3[label="GNS3"];
-        haos[label="Home Assistant OS\n(HAOS)"];
         windows[label="Windows Server 2022\n(AD/DS)"]
     }
 
@@ -38,11 +37,22 @@ digraph homelab {
         laptop[label="Laptop"];
     }
 
+    subgraph cluster_containers {
+        label="Docker Containers";
+        bgcolor="white";
+        node[style="dashed"];
+
+        gitea[label="Gitea"];
+        portainer[label="Portainer"];
+    }
+
     hypervisor -> opnsense;
     hypervisor -> docker;
     hypervisor -> gns3;
-    hypervisor -> haos;
     hypervisor -> windows;
+
+    docker -> gitea;
+    docker -> portainer;
 
     opnsense -> tailscale;
 
