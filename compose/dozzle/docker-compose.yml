@@ -1,0 +1,21 @@
+services:
+  dozzle:
+    image: amir20/dozzle:latest
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - /srv/dozzle_data:/data
+    ports:
+      - 8082:8080
+    environment:
+      - DOZZLE_ENABLE_SHELL=true
+    networks:
+      - default
+      - proxy
+
+networks:
+  proxy:
+    external: true
+  default:
+
+volumes:
+  dozzle_data:
