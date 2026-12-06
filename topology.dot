@@ -12,6 +12,7 @@ digraph homelab {
     subgraph cluster_network {
         label="Networking";
         bgcolor="white";
+        node[style="dashed"];
 
         opnsense[label="OPNsense\n(VM LAN, Tailnet exit node)"];
         tailscale[label="Tailscale"];
@@ -20,6 +21,7 @@ digraph homelab {
     subgraph cluster_services {
         label="VM Services";
         bgcolor="white";
+        node[style="dashed"];
 
         docker[label="Docker\n(Debian)"];
         gns3[label="GNS3"];
@@ -44,6 +46,9 @@ digraph homelab {
 
         gitea[label="Gitea"];
         portainer[label="Portainer"];
+        npm[label="Nginx Proxy Manager"];
+        filegator[label="FileGator"];
+        dashy[label="Dashy"];
     }
 
     hypervisor -> opnsense;
@@ -51,8 +56,11 @@ digraph homelab {
     hypervisor -> gns3;
     hypervisor -> windows;
 
-    docker -> gitea;
-    docker -> portainer;
+    docker -> npm
+    npm -> gitea;
+    npm -> portainer;
+    npm -> filegator;
+    npm -> dashy;
 
     opnsense -> tailscale;
 
