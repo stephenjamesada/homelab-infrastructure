@@ -48,8 +48,18 @@ documentation easier.
 - Dashy (homelab homepage)
 - Nginx Proxy Manager (NPM; reverse proxy for all web services)
 
----
-
 ## Topology
 
 ![Homelab Topology](topology.svg)
+
+---
+
+## Misc.
+
+### Licenses Used
+
+- MIT License
+- CC BY 4.0
+
+MIT License gives coverage to software used in this repository, and is limited in scope to software.
+CC BY 4.0 fills the gaps by covering documentation, diagrams, and other configurations present.
