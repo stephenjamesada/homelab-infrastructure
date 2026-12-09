@@ -1,0 +1,17 @@
+<pool type='dir'>
+  <name>boot</name>
+  <capacity unit='bytes'>783769272320</capacity>
+  <allocation unit='bytes'>179503595520</allocation>
+  <available unit='bytes'>604265676800</available>
+  <source>
+  </source>
+  <target>
+    <path>/var/lib/libvirt/boot</path>
+    <permissions>
+      <mode>0711</mode>
+      <owner>0</owner>
+      <group>0</group>
+    </permissions>
+  </target>
+</pool>
+

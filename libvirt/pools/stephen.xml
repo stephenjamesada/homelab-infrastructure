@@ -1,0 +1,17 @@
+<pool type='dir'>
+  <name>stephen</name>
+  <capacity unit='bytes'>783769272320</capacity>
+  <allocation unit='bytes'>179503591424</allocation>
+  <available unit='bytes'>604265680896</available>
+  <source>
+  </source>
+  <target>
+    <path>/home/stephen</path>
+    <permissions>
+      <mode>0750</mode>
+      <owner>1000</owner>
+      <group>1000</group>
+    </permissions>
+  </target>
+</pool>
+

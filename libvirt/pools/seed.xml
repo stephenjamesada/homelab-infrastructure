@@ -1,0 +1,17 @@
+<pool type='dir'>
+  <name>seed</name>
+  <capacity unit='bytes'>783769272320</capacity>
+  <allocation unit='bytes'>179503591424</allocation>
+  <available unit='bytes'>604265680896</available>
+  <source>
+  </source>
+  <target>
+    <path>/var/lib/libvirt/images/seed</path>
+    <permissions>
+      <mode>0755</mode>
+      <owner>0</owner>
+      <group>0</group>
+    </permissions>
+  </target>
+</pool>
+
