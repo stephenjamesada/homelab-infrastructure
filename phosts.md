@@ -14,7 +14,6 @@
 | Hostname | Type | Role | Network |
 |----------|------|------|---------|
 | opnsense | Virtual | LAN | Lab    |
-| haos     | Virtual | Home Assistant | Lab    |
 | gns3vm  | Virtual | Network topologies | Lab    |
 | docker-debian | Virtual | Docker | Lab    |
 | WIN-JILKRN87TK8 | Virtual | Windows Server 2022 for AD/DS | Lab    |

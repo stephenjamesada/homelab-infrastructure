@@ -10,6 +10,7 @@ This is my repository for documenting what my single-machine homelab is and what
 - [topology.svg](topology.svg) → Generated vector image of the topology
 - [build-topology.sh](build-topology.sh) → Extremely simple Bash script that automates topology construction
 - [ansible/](ansible) → Ansible configuration, inventory and playbooks
+- [compose/](compose) → Docker compose files separated by service
 
 ## Hardware
 
@@ -28,13 +29,20 @@ This is my repository for documenting what my single-machine homelab is and what
 
 - OPNsense (VM LAN, tailnet exit node, subnet routes advertised to nodes on tailnet)
 - GNS3 (for network topologies; see [topologies](https://github.com/stephenjamesada/topologies))
-- HAOS (home automation; considered for removal)
 - Debian (planned for Docker)
 - Windows Server 2022 (Active Directory learning)
 
 > My Windows Server 2022 license expires soon, so the plan is to swap it out either with Fedora Server,
 > Rocky Linux, or AlmaLinux and use FreeIPA as a replacement identity server. I may also consider removing
 > HAOS from the stack because it has been sitting unused for some time now, so I can save resources.
+
+## Docker Containers
+
+- Gitea (self-host repositories)
+- FileGator (surface-level srv administration)
+- Portainer (container management)
+- Dashy (homelab homepage)
+- Nginx Proxy Manager (NPM; reverse proxy for all web services)
 
 ---
 

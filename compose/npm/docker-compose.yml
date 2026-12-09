@@ -1,0 +1,24 @@
+services:
+  app:
+    image: 'jc21/nginx-proxy-manager:2.17.1'
+    restart: unless-stopped
+
+    ports:
+      - '80:80' # Public HTTP Port
+      - '443:443' # Public HTTPS Port
+      - '81:81' # Admin Web Port
+
+    environment:
+      TZ: "America/Chicago"
+
+    volumes:
+      - /srv/npm-data:/data
+      - /srv/letsencrypt:/etc/letsencrypt
+
+    networks:
+      - default
+      - proxy
+
+networks:
+  proxy:
+    external: true

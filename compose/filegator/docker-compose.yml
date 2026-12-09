@@ -1,0 +1,15 @@
+services:
+  filegator:
+    container_name: filegator
+    image: filegator/filegator:v7
+    restart: always
+    ports:
+      - "8081:8080"
+    volumes:
+      - /srv:/var/www/filegator/repository
+    networks:
+      - proxy
+
+networks:
+  proxy:
+    external: true
