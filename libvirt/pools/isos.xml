@@ -1,0 +1,12 @@
+<pool type='dir'>
+  <name>isos</name>
+  <capacity unit='bytes'>0</capacity>
+  <allocation unit='bytes'>0</allocation>
+  <available unit='bytes'>0</available>
+  <source>
+  </source>
+  <target>
+    <path>/home/stephen/isos</path>
+  </target>
+</pool>
+
