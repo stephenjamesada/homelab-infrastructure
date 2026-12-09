@@ -1,0 +1,32 @@
+services:
+  uptime-kuma:
+    image: louislam/uptime-kuma:2
+    container_name: uptime-kuma
+    restart: always
+    ports:
+      - "3001:3001" 
+    volumes:
+      - /srv/kuma-data:/app/data
+    environment:
+      - TZ=America/Chicago  # Set the timezone (change to your preferred local timezone so monitoring times are the same)
+      - UMASK=0022 
+    networks:
+      - kuma_network  # add your own custom network config
+      - proxy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:3001"]
+      interval: 30s
+      retries: 3
+      start_period: 10s
+      timeout: 5s
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+networks:
+  kuma_network:
+    driver: bridge
+  proxy:
+    external: true
