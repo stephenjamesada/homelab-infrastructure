@@ -11,6 +11,10 @@ This is my repository for documenting what my single-machine homelab is and what
 - [build-topology.sh](build-topology.sh) → Extremely simple Bash script that automates topology construction
 - [ansible/](ansible) → Ansible configuration, inventory and playbooks
 - [compose/](compose) → Docker compose files separated by service
+- [libvirt/](libvirt) → Libvirt domain, network, and pool configuration XMLs
+
+> README files in subdirectories will function mostly as guides to make browsing the configs and supplemental
+documentation easier.
 
 ## Hardware
 
