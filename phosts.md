@@ -15,5 +15,5 @@
 |----------|------|------|---------|
 | opnsense | Virtual | LAN | Lab    |
 | gns3vm  | Virtual | Network topologies | Lab    |
-| docker-debian | Virtual | Docker | Lab    |
-| WIN-JILKRN87TK8 | Virtual | Windows Server 2022 for AD/DS | Lab    |
+| docker-debian.home.arpa | Virtual | Docker | Lab    |
+| ipa.home.arpa | Virtual | FreeIPA | Lab    |
