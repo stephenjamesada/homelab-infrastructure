@@ -25,7 +25,7 @@ digraph homelab {
 
         docker[label="Docker\n(Debian)"];
         gns3[label="GNS3"];
-        windows[label="Windows Server 2022\n(AD/DS)"]
+        rocky[label="FreeIPA\n(Rocky Linux 10)"];
     }
 
     subgraph cluster_devices {
@@ -49,18 +49,20 @@ digraph homelab {
         npm[label="Nginx Proxy Manager"];
         filegator[label="FileGator"];
         dashy[label="Dashy"];
+        uptimekuma[label="Uptime Kuma"];
     }
 
     hypervisor -> opnsense;
     hypervisor -> docker;
     hypervisor -> gns3;
-    hypervisor -> windows;
+    hypervisor -> rocky;
 
-    docker -> npm
+    docker -> npm;
     npm -> gitea;
     npm -> portainer;
     npm -> filegator;
     npm -> dashy;
+    npm -> uptimekuma;
 
     opnsense -> tailscale;
 
