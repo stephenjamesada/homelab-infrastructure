@@ -1,0 +1,19 @@
+---
+- name: System update for all virtual machines using APT
+  hosts: debian_based
+  gather_facts: false
+  tasks:
+  - name: Update all packages
+    become: true
+    ansible.builtin.apt:
+      update_cache: true
+      name: '*'
+      state: latest
+    ansible.builtin.stat:
+      path: /var/run/reboot-required
+    register: reboot_status
+  
+  - name: Reboot the system (if needed)
+    become: true
+    when: reboot_status.stat.exists
+    ansible.builtin.reboot:
