@@ -32,6 +32,8 @@ documentation easier.
 
 - KVM/QEMU
 - Tailscale
+- Ansible
+- OpenTofu
 
 ## Virtual Machines
 
