@@ -37,7 +37,7 @@ documentation easier.
 
 - OPNsense (VM LAN, tailnet exit node, subnet routes advertised to nodes on tailnet)
 - GNS3 (for network topologies; see [topologies](https://github.com/stephenjamesada/topologies))
-- Debian (planned for Docker)
+- Debian (for Docker services)
 - Rocky Linux 10 (FreeIPA)
 
 ## Docker Containers
