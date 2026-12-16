@@ -50,12 +50,28 @@ digraph homelab {
         filegator[label="FileGator"];
         dashy[label="Dashy"];
         uptimekuma[label="Uptime Kuma"];
+        dozzle[label="Dozzle"];
+        beszel[label="Beszel"];
     }
 
-    hypervisor -> opnsense;
-    hypervisor -> docker;
-    hypervisor -> gns3;
-    hypervisor -> rocky;
+    subgraph cluster_host_software {
+        label="Host Software";
+        bgcolor="white";
+        node[style="dashed"];
+
+        ansible[label="Ansible"];
+        opentofu[label="OpenTofu"];
+    }
+
+    hypervisor -> ansible;
+    hypervisor -> opentofu;
+
+    ansible -> docker;
+    ansible -> gns3;
+    ansible -> rocky;
+    ansible -> opnsense;
+
+    opentofu -> docker;
 
     docker -> npm;
     npm -> gitea;
@@ -63,6 +79,8 @@ digraph homelab {
     npm -> filegator;
     npm -> dashy;
     npm -> uptimekuma;
+    npm -> dozzle;
+    npm -> beszel;
 
     opnsense -> tailscale;
 
