@@ -1,15 +1,3 @@
-terraform {
-  required_providers {
-    libvirt = {
-      source = "dmacvicar/libvirt"
-    }
-  }
-}
-
-provider "libvirt" {
-  uri = "qemu:///system"
-}
-
 # Resource address: libvirt_domain.docker_debian
 resource "libvirt_domain" "docker_debian" {
   name                = "debian13"
@@ -348,12 +336,3 @@ resource "libvirt_domain" "docker_debian" {
     ]
   }
 }
-
-# Resource address: libvirt_domain.gns3vm
-# resource "libvirt_domain" "gns3vm" {}
-
-# Resource address: libvirt_domain.rocky-ipa
-# resource "libvirt_domain" "rocky-ipa" {}
-
-# Resource address: libvirt_domain.opnsense
-# resource "libvirt_domain" "opnsense" {}
