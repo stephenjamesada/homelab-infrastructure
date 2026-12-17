@@ -27,6 +27,13 @@
 - *(libvirt/pools)* Add inactive isos pool to libvirt pools
 - *(compose)* Add uptime kuma subdirectory to compose directory
 - *(topology)* Add uptime kuma and rocky to topology, remove windows server 2022
+- *(tofu)* Add new directory tofu for opentofu, commit main.tf and lock file
+- *(tofu)* Add single resource block for debian vm to main.tf
+- *(main.tf)* Complete first resource block for debian docker vm
+- *(hosts.yml)* Modularize ansible hosts.yml, organizing machines by os
+- *(playbooks)* Add new system-update.yml ansible playbook
+- *(githooks)* Create first githooks script; tokei post-commit for codebase stats
+- *(topology)* Add dozzle and beszel to docker containers subgraph, create new host software subgraph consisting of ansible and opentofu
 
 ### 📚 Documentation
 
@@ -43,9 +50,27 @@
 - Add readme files for compose and libvirt, including libvirt subdirectories
 - *(compose/readme)* Add uptime kuma to bullet to top-level compose readme
 - *(phosts)* Append docker-debian hostname to include .home.arpa realm, replace windows server 2022 entry with rocky-ipa entry
+- *(security)* Add security policy for the repository
+- *(readme)* Add new misc. section with a licenses used subsection in readme
+- *(readme)* List directories first and add SECURITY.md, LICENSE.txt, and LICENSE-DOCUMENTATION.txt bullets to repository contents section, remove blockquote and windows server from virtual machines section, add uptime kuma to docker containers section
+- Add tofu bullet to main readme repository contents section, add separate readme for tofu directory
+- *(readme)* Edit debian vm bullet in virtual machine listing to change it from a status to its current purpose in the lab
+- *(readme)* Add ansible and opentofu bullets to host software section in root readme
+- *(tofu)* Update tofu readme in accordance with new modular .tf files
 
 ### ⚙️ Miscellaneous Tasks
 
 - *(dirs)* Delete docker compose directory
 - *(gitignore)* Turn hosts.md into a dotfile and add it to gitignore to hide tailscale information
 - *(gitignore)* Add .env to .gitignore
+- *(licenses)* Add .txt file extension to LICENSE and LICENSE-DOCUMENTATION
+- *(ansible)* Rename hosts group from ubuntu to linux_vms
+- *(ansible)* Rename sysinfo.yml playbook to system-info.yml
+- *(gitignore)* Add .terraform from opentofu to gitignore
+- *(gitignore)* Add additional opentofu artifacts and .lazytf to gitignore
+- *(tofu)* Split main.tf into modular files; docker.tf [debian machine], providers.tf, versions.tf
+
+### 💼 Other
+
+- Add MIT license to repo
+- *(documentation)* Add secondary license CC BY 4.0 for coverage of non-software repository content
