@@ -5,15 +5,16 @@ This is my repository for documenting what my single-machine homelab is and what
 
 ## Repository Contents
 
-- [ansible/](ansible) → Ansible configuration, inventory and playbooks
-- [compose/](compose) → Docker compose files separated by service
-- [libvirt/](libvirt) → Libvirt domain, network, and pool configuration XMLs
-- [phosts.md](phosts.md) → Public hosts file, showing basic node information
-- [topology.dot](topology.dot) → Graph-as-code for topology diagram
-- [topology.svg](topology.svg) → Generated vector image of the topology
-- [build-topology.sh](build-topology.sh) → Extremely simple Bash script that automates topology construction
-- [SECURITY.md](SECURITY.md) → Security policy for this repository
-- [LICENSE.txt](LICENSE.txt) → MIT License
+- [ansible/](ansible)                                    → Ansible configuration, inventory and playbooks
+- [compose/](compose)                                    → Docker compose files separated by service
+- [libvirt/](libvirt)                                    → Libvirt domain, network, and pool configuration XMLs
+- [tofu/](tofu)                                          → OpenTofu HCL infrastructure configurations
+- [phosts.md](phosts.md)                                 → Public hosts file, showing basic node information
+- [topology.dot](topology.dot)                           → Graph-as-code for topology diagram
+- [topology.svg](topology.svg)                           → Generated vector image of the topology
+- [build-topology.sh](build-topology.sh)                 → Extremely simple Bash script that automates topology construction
+- [SECURITY.md](SECURITY.md)                             → Security policy for this repository
+- [LICENSE.txt](LICENSE.txt)                             → MIT License
 - [LICENSE-DOCUMENTATION.txt](LICENSE-DOCUMENTATION.txt) → CC BY 4.0
 
 > README files in subdirectories will function mostly as guides to make browsing the configs and supplemental
@@ -31,12 +32,14 @@ documentation easier.
 
 - KVM/QEMU
 - Tailscale
+- Ansible
+- OpenTofu
 
 ## Virtual Machines
 
 - OPNsense (VM LAN, tailnet exit node, subnet routes advertised to nodes on tailnet)
 - GNS3 (for network topologies; see [topologies](https://github.com/stephenjamesada/topologies))
-- Debian (planned for Docker)
+- Debian (for Docker services)
 - Rocky Linux 10 (FreeIPA)
 
 ## Docker Containers
