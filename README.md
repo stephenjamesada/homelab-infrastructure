@@ -73,6 +73,10 @@ documentation easier.
 
 ![Portainer Dashboard](images/portainer.png)
 
+### Nginx Proxy Manager (NPM)
+
+![NPM Proxy Host Dashboard](images/npm.png)
+
 ---
 
 ## Misc.
