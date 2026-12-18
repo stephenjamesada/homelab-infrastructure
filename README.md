@@ -65,6 +65,10 @@ documentation easier.
 
 ![Beszel Dashboard](images/beszel.png)
 
+### Gitea
+
+![Gitea Feed](images/gitea.png)
+
 ---
 
 ## Misc.
