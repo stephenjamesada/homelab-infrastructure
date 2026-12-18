@@ -61,6 +61,10 @@ documentation easier.
 
 ![Dashy Homepage](images/dashy.png)
 
+### Beszel
+
+![Beszel Dashboard](images/beszel.png)
+
 ---
 
 ## Misc.
