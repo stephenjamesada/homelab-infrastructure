@@ -69,6 +69,10 @@ documentation easier.
 
 ![Gitea Feed](images/gitea.png)
 
+### Portainer
+
+![Portainer Dashboard](images/portainer.png)
+
 ---
 
 ## Misc.
