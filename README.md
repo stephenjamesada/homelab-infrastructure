@@ -53,7 +53,13 @@ documentation easier.
 
 ## Topology
 
-![Homelab Topology](topology.svg)
+![Homelab Topology](images/topology.svg)
+
+## Pages
+
+### Dashy
+
+![Dashy Homepage](images/dashy.png)
 
 ---
 
