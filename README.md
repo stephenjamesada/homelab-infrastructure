@@ -53,7 +53,29 @@ documentation easier.
 
 ## Topology
 
-![Homelab Topology](topology.svg)
+![Homelab Topology](images/topology.svg)
+
+## Pages
+
+### Dashy
+
+![Dashy Homepage](images/dashy.png)
+
+### Beszel
+
+![Beszel Dashboard](images/beszel.png)
+
+### Gitea
+
+![Gitea Feed](images/gitea.png)
+
+### Portainer
+
+![Portainer Dashboard](images/portainer.png)
+
+### Nginx Proxy Manager (NPM)
+
+![NPM Proxy Host Dashboard](images/npm.png)
 
 ---
 
