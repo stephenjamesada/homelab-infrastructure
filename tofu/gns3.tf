@@ -16,6 +16,7 @@ resource "libvirt_domain" "gns3" {
   on_poweroff         = "destroy"
   on_reboot           = "restart"
   on_crash            = "destroy"
+  autostart = true
 
   resource = {
     partition = "/machine"

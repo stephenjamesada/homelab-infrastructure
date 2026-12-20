@@ -8,7 +8,7 @@ resource "libvirt_domain" "docker_debian" {
   vcpu                = 2
   type                = "kvm"
 
-  autostart      = false
+  autostart      = true
   vcpu_placement = "static"
   resource = {
     partition = "/machine"
