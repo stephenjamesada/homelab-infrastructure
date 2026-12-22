@@ -9,6 +9,7 @@ This is my repository for documenting what my single-machine homelab is and what
 - [compose/](compose)                                    → Docker compose files separated by service
 - [libvirt/](libvirt)                                    → Libvirt domain, network, and pool configuration XMLs
 - [tofu/](tofu)                                          → OpenTofu HCL infrastructure configurations
+- [packer/](packer)                                      → Golden images made with Packer, image-specific cloud-init configs
 - [phosts.md](phosts.md)                                 → Public hosts file, showing basic node information
 - [topology.dot](topology.dot)                           → Graph-as-code for topology diagram
 - [topology.svg](topology.svg)                           → Generated vector image of the topology
@@ -34,6 +35,7 @@ documentation easier.
 - Tailscale
 - Ansible
 - OpenTofu
+- Packer
 
 ## Virtual Machines
 
