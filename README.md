@@ -23,11 +23,19 @@ documentation easier.
 
 ## Hardware
 
+![ThinkPad T560 opened with pfetch](images/thinkpad-3.jpg)
+
 - **Machine**: Lenovo Thinkpad T560
 - **OS**: Ubuntu Server (Noble Numbat)
 - **CPU**: Intel Core i5-6200U
 - **RAM**: Kingston 16GB DDR3
 - **Storage**: Intel DC S3700-Series 1TB Enterprise SATA SSD
+
+![TP-Link TL-SG105 Network Switch](images/lab-switch.jpg)
+
+- **Switch**: TP-Link TL-SG105 Network Switch
+- **Cables**: 3ft CAT6 Ethernet Cables
+- **Connections**: ThinkPad (Uplink), PS5, Desktop
 
 ## Host Software
 
