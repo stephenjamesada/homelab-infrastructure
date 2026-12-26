@@ -61,6 +61,8 @@ documentation easier.
 - Dashy (homelab homepage)
 - Nginx Proxy Manager (NPM; reverse proxy for all web services)
 - Uptime Kuma
+- Beszel
+- Dozzle
 
 ## Topology
 
